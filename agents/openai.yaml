@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Studio"
+  short_description: "Adaptive web design, implementation and browser QA"
+  default_prompt: "Use $frontend-studio to build or refine this interface and verify the main user flow."

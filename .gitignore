@@ -1,0 +1,7 @@
+references/preferences*.md
+node_modules/
+.env*
+.DS_Store
+Thumbs.db
+test-results/
+playwright-report/
